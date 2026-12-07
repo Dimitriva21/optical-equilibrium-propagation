@@ -1,0 +1,68 @@
+{
+  "study": "baseline",
+  "seed": 42,
+  "reuse_model": true,
+  "defaults": {
+    "data": {"batch_size": 64, "encoding": [-1, 1], "normalize": "minmax", "shuffle": true},
+    "architecture": {
+      "dim_active": [784, 10],
+      "dim_suphid": [500],
+      "dim_rank": [355],
+      "init_states": "non_zero",
+      "init_param": "paper_continuous",
+      "quant_param": ["limit", 1.5707963267948966]
+    },
+    "hamiltonian": {
+      "cost_function_type": "QuadraticCost",
+      "activation": "SinActivation",
+      "potential_k": 2,
+      "potential_constant": 1,
+      "potential_phase": 0,
+      "type_diag": "Slower-diag",
+      "exact_impl": true,
+      "layer_prefactor": 1.0
+    },
+    "training": {
+      "epochs": 50,
+      "n_free": 40,
+      "n_clamp": 10,
+      "epsilon": 0.12,
+      "beta": 0.75,
+      "eta_list": [[0.1, 0.1], [0.1, 0.1]],
+      "l2": [0.0, 0.0, 0.0],
+      "verbose": 0,
+      "method_inf": "basic",
+      "method_lr": ["adam", "adam"]
+    },
+    "testing": {"n_steps": 40, "epsilon": 0.12, "method": "basic", "detailed_stat": true},
+    "implementation": "hybrid",
+    "run_count": 2
+  },
+  "jobs": [
+    {
+      "source_id": "source_2b1d35df3ba6f7fa",
+      "torch_numpy_seed": 47,
+      "configurations": [{"experiment_id": "baseline_2b1d35df3ba6", "label": "Normal"}]
+    },
+    {
+      "source_id": "source_57b9fb8d8c029952",
+      "torch_numpy_seed": 46,
+      "configurations": [{"experiment_id": "baseline_57b9fb8d8c02", "label": "Normal"}]
+    },
+    {
+      "source_id": "source_8dc6bd1a813c8551",
+      "torch_numpy_seed": 43,
+      "configurations": [{"experiment_id": "baseline_8dc6bd1a813c", "label": "Normal"}]
+    },
+    {
+      "source_id": "source_bf1324b730c88eb0",
+      "torch_numpy_seed": 44,
+      "configurations": [{"experiment_id": "baseline_bf1324b730c8", "label": "Normal"}]
+    },
+    {
+      "source_id": "source_e0e5a913b0cfb1a2",
+      "torch_numpy_seed": 45,
+      "configurations": [{"experiment_id": "baseline_e0e5a913b0cf", "label": "Normal"}]
+    }
+  ]
+}

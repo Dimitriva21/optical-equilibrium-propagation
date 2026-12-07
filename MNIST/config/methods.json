@@ -1,0 +1,160 @@
+{
+  "study": "methods",
+  "seed": 42,
+  "reuse_model": true,
+  "defaults": {
+    "data": {"batch_size": 64, "encoding": [-1, 1], "normalize": "minmax", "shuffle": true},
+    "architecture": {
+      "dim_active": [784, 10],
+      "dim_suphid": [500],
+      "dim_rank": [355],
+      "init_states": "non_zero",
+      "init_param": "paper_continuous",
+      "quant_param": ["limit", 1.5707963267948966]
+    },
+    "hamiltonian": {
+      "cost_function_type": "QuadraticCost",
+      "activation": "SinActivation",
+      "potential_k": 2,
+      "potential_constant": 1,
+      "potential_phase": 0,
+      "layer_prefactor": 1.0
+    },
+    "training": {
+      "epochs": 50,
+      "n_free": 40,
+      "n_clamp": 10,
+      "epsilon": 0.12,
+      "beta": 0.75,
+      "eta_list": [[0.1, 0.1], [0.1, 0.1]],
+      "l2": [0.0, 0.0, 0.0],
+      "verbose": 0,
+      "method_inf": "basic",
+      "method_lr": ["adam", "adam"]
+    },
+    "testing": {"n_steps": 40, "epsilon": 0.12, "method": "basic", "detailed_stat": true},
+    "implementation": "hybrid"
+  },
+  "jobs": [
+    {
+      "source_id": "source_0c8a7471406cbabf",
+      "torch_numpy_seed": 43,
+      "configurations": [
+        {
+          "experiment_id": "methods_0c8a7471406c",
+          "label": "No-mask",
+          "hamiltonian": {"type_diag": "No-mask", "exact_impl": true},
+          "run_count": 2
+        }
+      ]
+    },
+    {
+      "source_id": "source_1c30225d2e6299c2",
+      "torch_numpy_seed": 43,
+      "configurations": [
+        {
+          "experiment_id": "methods_1c30225d2e62",
+          "label": "No-mask",
+          "hamiltonian": {"type_diag": "No-mask", "exact_impl": true},
+          "run_count": 8
+        }
+      ]
+    },
+    {
+      "source_id": "source_3ad1fe192eeb4745",
+      "torch_numpy_seed": 46,
+      "configurations": [
+        {
+          "experiment_id": "methods_3ad1fe192eeb",
+          "label": "Slower-diag (Approx)",
+          "hamiltonian": {"type_diag": "Slower-diag", "exact_impl": false},
+          "run_count": 2
+        }
+      ]
+    },
+    {
+      "source_id": "source_52cf34547c4c114a",
+      "torch_numpy_seed": 44,
+      "configurations": [
+        {
+          "experiment_id": "methods_52cf34547c4c",
+          "label": "No-diag (Approx)",
+          "hamiltonian": {"type_diag": "No-diag", "exact_impl": false},
+          "run_count": 2
+        }
+      ]
+    },
+    {
+      "source_id": "source_9668ad6926085e05",
+      "torch_numpy_seed": 47,
+      "configurations": [
+        {
+          "experiment_id": "methods_9668ad692608",
+          "label": "Slower-diag (Exact)",
+          "hamiltonian": {"type_diag": "Slower-diag", "exact_impl": true},
+          "run_count": 2
+        }
+      ]
+    },
+    {
+      "source_id": "source_9fe4c065fcd55199",
+      "torch_numpy_seed": 45,
+      "configurations": [
+        {
+          "experiment_id": "methods_9fe4c065fcd5",
+          "label": "No-diag (Exact)",
+          "hamiltonian": {"type_diag": "No-diag", "exact_impl": true},
+          "run_count": 8
+        }
+      ]
+    },
+    {
+      "source_id": "source_bd0b44587b108822",
+      "torch_numpy_seed": 45,
+      "configurations": [
+        {
+          "experiment_id": "methods_bd0b44587b10",
+          "label": "No-diag (Exact)",
+          "hamiltonian": {"type_diag": "No-diag", "exact_impl": true},
+          "run_count": 2
+        }
+      ]
+    },
+    {
+      "source_id": "source_c25e63844f294819",
+      "torch_numpy_seed": 47,
+      "configurations": [
+        {
+          "experiment_id": "methods_c25e63844f29",
+          "label": "Slower-diag (Exact)",
+          "hamiltonian": {"type_diag": "Slower-diag", "exact_impl": true},
+          "run_count": 8
+        }
+      ]
+    },
+    {
+      "source_id": "source_f8349f8a185f1d82",
+      "torch_numpy_seed": 46,
+      "configurations": [
+        {
+          "experiment_id": "methods_f8349f8a185f",
+          "label": "Slower-diag (Approx)",
+          "hamiltonian": {"type_diag": "Slower-diag", "exact_impl": false},
+          "run_count": 8
+        }
+      ]
+    },
+    {
+      "source_id": "source_f85c8c16993a26ad",
+      "torch_numpy_seed": 44,
+      "configurations": [
+        {
+          "experiment_id": "methods_f85c8c16993a",
+          "label": "No-diag (Approx)",
+          "hamiltonian": {"type_diag": "No-diag", "exact_impl": false},
+          "run_count": 8
+        }
+      ]
+    }
+  ]
+}

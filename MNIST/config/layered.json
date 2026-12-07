@@ -1,0 +1,97 @@
+{
+  "study": "layered",
+  "seed": 42,
+  "reuse_model": true,
+  "defaults": {
+    "data": {
+      "batch_size": 64,
+      "encoding": [
+        -1,
+        1
+      ],
+      "normalize": "minmax",
+      "shuffle": true,
+      "test_shuffle": false
+    },
+    "architecture": {
+      "dim_active": [
+        784,
+        500,
+        10
+      ],
+      "dim_suphid": [
+        400,
+        100
+      ],
+      "dim_rank": [
+        800,
+        400
+      ],
+      "init_states": "non_zero",
+      "init_param": "paper_continuous",
+      "quant_param": [
+        "limit",
+        1.5707963267948966
+      ]
+    },
+    "hamiltonian": {
+      "potential_k": 2,
+      "potential_constant": 1.0,
+      "potential_phase": 0,
+      "type_diag": "Slower-diag",
+      "exact_impl": false,
+      "layer_prefactor": [
+        1.0,
+        1.0
+      ]
+    },
+    "training": {
+      "epochs": 110,
+      "n_free": 48,
+      "n_clamp": 12,
+      "epsilon": 0.12,
+      "beta": 0.3,
+      "eta_list": [
+        [
+          0.08,
+          0.08
+        ],
+        [
+          0.08,
+          0.08
+        ]
+      ],
+      "l2": [
+        0.0,
+        0.0
+      ],
+      "verbose": 1,
+      "method_inf": "basic",
+      "method_lr": [
+        "adam",
+        "adam"
+      ]
+    },
+    "testing": {
+      "n_steps": 48,
+      "epsilon": 0.12,
+      "method": "basic",
+      "detailed_stat": true,
+      "seed_offset": 100000
+    },
+    "implementation": "hybrid",
+    "run_count": 1
+  },
+  "jobs": [
+    {"source_id": "layered_seed_043", "torch_numpy_seed": 43, "configurations": [{"experiment_id": "layered_seed_043", "label": "Layered"}]},
+    {"source_id": "layered_seed_044", "torch_numpy_seed": 44, "configurations": [{"experiment_id": "layered_seed_044", "label": "Layered"}]},
+    {"source_id": "layered_seed_045", "torch_numpy_seed": 45, "configurations": [{"experiment_id": "layered_seed_045", "label": "Layered"}]},
+    {"source_id": "layered_seed_046", "torch_numpy_seed": 46, "configurations": [{"experiment_id": "layered_seed_046", "label": "Layered"}]},
+    {"source_id": "layered_seed_047", "torch_numpy_seed": 47, "configurations": [{"experiment_id": "layered_seed_047", "label": "Layered"}]},
+    {"source_id": "layered_seed_048", "torch_numpy_seed": 48, "configurations": [{"experiment_id": "layered_seed_048", "label": "Layered"}]},
+    {"source_id": "layered_seed_049", "torch_numpy_seed": 49, "configurations": [{"experiment_id": "layered_seed_049", "label": "Layered"}]},
+    {"source_id": "layered_seed_050", "torch_numpy_seed": 50, "configurations": [{"experiment_id": "layered_seed_050", "label": "Layered"}]},
+    {"source_id": "layered_seed_051", "torch_numpy_seed": 51, "configurations": [{"experiment_id": "layered_seed_051", "label": "Layered"}]},
+    {"source_id": "layered_seed_052", "torch_numpy_seed": 52, "configurations": [{"experiment_id": "layered_seed_052", "label": "Layered"}]}
+  ]
+}

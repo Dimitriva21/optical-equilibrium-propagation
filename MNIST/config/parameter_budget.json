@@ -1,0 +1,99 @@
+{
+  "study": "parameter_budget",
+  "seed": 42,
+  "reuse_model": false,
+  "defaults": {
+    "data": {"batch_size": 64, "encoding": [-1, 1], "normalize": "minmax", "shuffle": true},
+    "architecture": {
+      "dim_active": [784, 10],
+      "init_states": "non_zero",
+      "init_param": "paper_continuous",
+      "quant_param": ["limit", 1.5707963267948966]
+    },
+    "hamiltonian": {
+      "potential_k": 2,
+      "potential_constant": 1,
+      "potential_phase": 0,
+      "layer_prefactor": 1.0,
+      "type_diag": "Slower-diag",
+      "exact_impl": false
+    },
+    "training": {
+      "epochs": 30,
+      "n_free": 40,
+      "n_clamp": 10,
+      "epsilon": 0.12,
+      "beta": 0.5,
+      "eta_list": [[0.1, 0.1], [0.1, 0.1], [0.1, 0.1], [0.1, 0.1]],
+      "l2": [0.0, 0.0, 0.0],
+      "verbose": 0,
+      "method_inf": "basic",
+      "method_lr": ["adam", "adam"]
+    },
+    "testing": {"n_steps": 40, "epsilon": 0.12, "method": "basic", "detailed_stat": true},
+    "implementation": "original",
+    "run_count": 10
+  },
+  "jobs": [
+    {
+      "source_id": "source_068cbf335474b245",
+      "configurations": [
+        {
+          "experiment_id": "parameter_budget_068cbf335474_ffe832",
+          "label": "P33345_K30_Nh332_ratio0.027",
+          "architecture": {"dim_suphid": [332], "dim_rank": [30]}
+        },
+        {
+          "experiment_id": "parameter_budget_068cbf335474_6d70d8",
+          "label": "P33345_K38_Nh102_ratio0.042",
+          "architecture": {"dim_suphid": [102], "dim_rank": [38]}
+        },
+        {
+          "experiment_id": "parameter_budget_068cbf335474_08792c",
+          "label": "P33345_K39_Nh80_ratio0.045_star",
+          "architecture": {"dim_suphid": [80], "dim_rank": [39]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_5f31cbc86f65ab17",
+      "configurations": [
+        {
+          "experiment_id": "parameter_budget_5f31cbc86f65_f5a504",
+          "label": "P20700_K23_Nh117_ratio0.025",
+          "architecture": {"dim_suphid": [117], "dim_rank": [23]}
+        },
+        {
+          "experiment_id": "parameter_budget_5f31cbc86f65_83101f",
+          "label": "P20700_K24_Nh80_ratio0.027_star",
+          "architecture": {"dim_suphid": [80], "dim_rank": [24]}
+        },
+        {
+          "experiment_id": "parameter_budget_5f31cbc86f65_614674",
+          "label": "P20700_K25_Nh46_ratio0.030",
+          "architecture": {"dim_suphid": [46], "dim_rank": [25]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_881e973be4db3db5",
+      "configurations": [
+        {
+          "experiment_id": "parameter_budget_881e973be4db_71ced7",
+          "label": "P39997_K37_Nh305_ratio0.034",
+          "architecture": {"dim_suphid": [305], "dim_rank": [37]}
+        },
+        {
+          "experiment_id": "parameter_budget_881e973be4db_f7bc72",
+          "label": "P39997_K46_Nh98_ratio0.052",
+          "architecture": {"dim_suphid": [98], "dim_rank": [46]}
+        },
+        {
+          "experiment_id": "parameter_budget_881e973be4db_15e307",
+          "label": "P39997_K47_Nh80_ratio0.054_star",
+          "architecture": {"dim_suphid": [80], "dim_rank": [47]}
+        }
+      ]
+    }
+  ]
+}

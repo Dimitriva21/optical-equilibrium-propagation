@@ -1,0 +1,184 @@
+{
+  "study": "figure3",
+  "seed": 42,
+  "reuse_model": true,
+  "defaults": {
+    "data": {"batch_size": 64, "encoding": [-1, 1], "normalize": "minmax", "shuffle": true},
+    "architecture": {
+      "dim_active": [784, 10],
+      "init_states": "non_zero",
+      "init_param": "paper_continuous",
+      "quant_param": ["limit", 1.5707963267948966]
+    },
+    "hamiltonian": {
+      "cost_function_type": "QuadraticCost",
+      "activation": "SinActivation",
+      "potential_k": 2,
+      "potential_constant": 1,
+      "potential_phase": 0,
+      "type_diag": "Slower-diag",
+      "exact_impl": true,
+      "layer_prefactor": 1.0
+    },
+    "training": {
+      "epochs": 50,
+      "n_free": 40,
+      "n_clamp": 10,
+      "epsilon": 0.12,
+      "beta": 0.75,
+      "eta_list": [[0.1, 0.1], [0.1, 0.1]],
+      "l2": [0.0, 0.0, 0.0],
+      "verbose": 0,
+      "method_inf": "basic",
+      "method_lr": ["adam", "adam"]
+    },
+    "testing": {"n_steps": 40, "epsilon": 0.12, "method": "basic", "detailed_stat": true},
+    "implementation": "hybrid",
+    "run_count": 10
+  },
+  "jobs": [
+    {
+      "source_id": "source_1a895d66d38a054b",
+      "torch_numpy_seed": 44,
+      "configurations": [
+        {
+          "experiment_id": "figure3_1a895d66d38a",
+          "label": "Rank_Pct_39_K_200",
+          "architecture": {"dim_suphid": [500], "dim_rank": [200]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_21a5335dd2f56aee",
+      "torch_numpy_seed": 44,
+      "configurations": [
+        {
+          "experiment_id": "figure3_21a5335dd2f5",
+          "label": "Nhid_1000_K_700",
+          "architecture": {"dim_suphid": [1000], "dim_rank": [700]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_2b6f2ad359316366",
+      "torch_numpy_seed": 45,
+      "configurations": [
+        {
+          "experiment_id": "figure3_2b6f2ad35931",
+          "label": "Rank_Pct_98_K_500",
+          "architecture": {"dim_suphid": [500], "dim_rank": [500]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_59f919039bba165f",
+      "torch_numpy_seed": 43,
+      "configurations": [
+        {
+          "experiment_id": "figure3_59f919039bba",
+          "label": "Nhid_256_K_179",
+          "architecture": {"dim_suphid": [256], "dim_rank": [179]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_73de03eb52583e75",
+      "torch_numpy_seed": 43,
+      "configurations": [
+        {
+          "experiment_id": "figure3_73de03eb5258",
+          "label": "Rank_Pct_1_K_5",
+          "architecture": {"dim_suphid": [500], "dim_rank": [5]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_76ca470d93c72bd4",
+      "torch_numpy_seed": 46,
+      "configurations": [
+        {
+          "experiment_id": "figure3_76ca470d93c7",
+          "label": "Rank_Pct_6_K_30",
+          "architecture": {"dim_suphid": [500], "dim_rank": [30]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_977dbdfd5fe2de52",
+      "torch_numpy_seed": 45,
+      "configurations": [
+        {
+          "experiment_id": "figure3_977dbdfd5fe2",
+          "label": "Rank_Pct_4_K_20",
+          "architecture": {"dim_suphid": [500], "dim_rank": [20]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_9e6fb339567e4bf8",
+      "torch_numpy_seed": 45,
+      "configurations": [
+        {
+          "experiment_id": "figure3_9e6fb339567e",
+          "label": "Nhid_64_K_45",
+          "architecture": {"dim_suphid": [64], "dim_rank": [45]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_a50b2cdfc5e0f0f8",
+      "torch_numpy_seed": 46,
+      "configurations": [
+        {
+          "experiment_id": "figure3_a50b2cdfc5e0",
+          "label": "Nhid_128_K_90",
+          "architecture": {"dim_suphid": [128], "dim_rank": [90]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_bfdceb5f57152214",
+      "torch_numpy_seed": 43,
+      "configurations": [
+        {
+          "experiment_id": "figure3_bfdceb5f5715",
+          "label": "Rank_Pct_20_K_100",
+          "architecture": {"dim_suphid": [500], "dim_rank": [100]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_d30ab6db31478cb1",
+      "torch_numpy_seed": 44,
+      "configurations": [
+        {
+          "experiment_id": "figure3_d30ab6db3147",
+          "label": "Rank_Pct_2_K_10",
+          "architecture": {"dim_suphid": [500], "dim_rank": [10]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_d9f883a1049b4475",
+      "torch_numpy_seed": 43,
+      "configurations": [
+        {
+          "experiment_id": "figure3_d9f883a1049b",
+          "label": "Nhid_16_K_11",
+          "architecture": {"dim_suphid": [16], "dim_rank": [11]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_f2910c62d3d09598",
+      "torch_numpy_seed": 44,
+      "configurations": [
+        {
+          "experiment_id": "figure3_f2910c62d3d0",
+          "label": "Nhid_32_K_22",
+          "architecture": {"dim_suphid": [32], "dim_rank": [22]}
+        }
+      ]
+    }
+  ]
+}

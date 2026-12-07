@@ -1,0 +1,109 @@
+{
+  "study": "precision",
+  "seed": 42,
+  "reuse_model": true,
+  "defaults": {
+    "data": {"batch_size": 64, "encoding": [-1, 1], "normalize": "minmax", "shuffle": true},
+    "architecture": {
+      "dim_active": [784, 10],
+      "dim_suphid": [500],
+      "dim_rank": [355],
+      "init_states": "non_zero",
+      "init_param": "paper_continuous"
+    },
+    "hamiltonian": {
+      "cost_function_type": "QuadraticCost",
+      "activation": "SinActivation",
+      "potential_k": 2,
+      "potential_constant": 1,
+      "potential_phase": 0,
+      "type_diag": "Slower-diag",
+      "exact_impl": false,
+      "layer_prefactor": 1.0
+    },
+    "training": {
+      "epochs": 50,
+      "n_free": 40,
+      "n_clamp": 10,
+      "epsilon": 0.12,
+      "beta": 0.75,
+      "eta_list": [[0.1, 0.1], [0.1, 0.1]],
+      "l2": [0.0, 0.0, 0.0],
+      "verbose": 0,
+      "method_inf": "basic",
+      "method_lr": ["adam", "adam"]
+    },
+    "testing": {"n_steps": 40, "epsilon": 0.12, "method": "basic", "detailed_stat": true},
+    "implementation": "hybrid",
+    "run_count": 10,
+    "trajectory_steps": 500
+  },
+  "jobs": [
+    {
+      "source_id": "source_1f3332839d5e6ad9",
+      "torch_numpy_seed": 47,
+      "configurations": [
+        {
+          "experiment_id": "precision_1f3332839d5e",
+          "label": "FP32",
+          "architecture": {"quant_param": ["limit", 1.5707963267948966]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_8f14095849d19b2e",
+      "torch_numpy_seed": 44,
+      "configurations": [
+        {
+          "experiment_id": "precision_8f14095849d1",
+          "label": "6-bit",
+          "architecture": {"quant_param": ["bit", 6]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_b811dc710d9c2868",
+      "torch_numpy_seed": 43,
+      "configurations": [
+        {
+          "experiment_id": "precision_b811dc710d9c",
+          "label": "8-bit",
+          "architecture": {"quant_param": ["bit", 8]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_cc70666dce9ccd40",
+      "torch_numpy_seed": 46,
+      "configurations": [
+        {
+          "experiment_id": "precision_cc70666dce9c",
+          "label": "12-bit",
+          "architecture": {"quant_param": ["bit", 12]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_d4cc4c51fdcc5aef",
+      "torch_numpy_seed": 44,
+      "configurations": [
+        {
+          "experiment_id": "precision_d4cc4c51fdcc",
+          "label": "10-bit",
+          "architecture": {"quant_param": ["bit", 10]}
+        }
+      ]
+    },
+    {
+      "source_id": "source_deed8b2d4ac1c9f9",
+      "torch_numpy_seed": 43,
+      "configurations": [
+        {
+          "experiment_id": "precision_deed8b2d4ac1",
+          "label": "4-bit",
+          "architecture": {"quant_param": ["bit", 4]}
+        }
+      ]
+    }
+  ]
+}

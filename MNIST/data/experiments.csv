@@ -1,0 +1,54 @@
+experiment_id,study,label,paper_item,run_count,input_units,output_units,active_units,supplementary_units,ranks,dynamical_units_per_layer,epochs,parameter_budget,config_file
+baseline_8dc6bd1a813c,baseline,Normal,Main text,2,784,10,"[784, 10]",[500],[355],[510],50,,config/baseline.json
+baseline_bf1324b730c8,baseline,Normal,Main text,2,784,10,"[784, 10]",[500],[355],[510],50,,config/baseline.json
+baseline_e0e5a913b0cf,baseline,Normal,Main text,2,784,10,"[784, 10]",[500],[355],[510],50,,config/baseline.json
+baseline_57b9fb8d8c02,baseline,Normal,Main text,2,784,10,"[784, 10]",[500],[355],[510],50,,config/baseline.json
+baseline_2b1d35df3ba6,baseline,Normal,Main text,2,784,10,"[784, 10]",[500],[355],[510],50,,config/baseline.json
+methods_0c8a7471406c,methods,No-mask,Table S1,2,784,10,"[784, 10]",[500],[355],[510],50,,config/methods.json
+methods_bd0b44587b10,methods,No-diag (Exact),Table S1,2,784,10,"[784, 10]",[500],[355],[510],50,,config/methods.json
+methods_52cf34547c4c,methods,No-diag (Approx),Table S1,2,784,10,"[784, 10]",[500],[355],[510],50,,config/methods.json
+methods_3ad1fe192eeb,methods,Slower-diag (Approx),Table S1,2,784,10,"[784, 10]",[500],[355],[510],50,,config/methods.json
+methods_9668ad692608,methods,Slower-diag (Exact),Table S1,2,784,10,"[784, 10]",[500],[355],[510],50,,config/methods.json
+methods_1c30225d2e62,methods,No-mask,Table S1,8,784,10,"[784, 10]",[500],[355],[510],50,,config/methods.json
+methods_f85c8c16993a,methods,No-diag (Approx),Table S1,8,784,10,"[784, 10]",[500],[355],[510],50,,config/methods.json
+methods_9fe4c065fcd5,methods,No-diag (Exact),Table S1,8,784,10,"[784, 10]",[500],[355],[510],50,,config/methods.json
+methods_f8349f8a185f,methods,Slower-diag (Approx),Table S1,8,784,10,"[784, 10]",[500],[355],[510],50,,config/methods.json
+methods_c25e63844f29,methods,Slower-diag (Exact),Table S1,8,784,10,"[784, 10]",[500],[355],[510],50,,config/methods.json
+precision_deed8b2d4ac1,precision,4-bit,Table 1,10,784,10,"[784, 10]",[500],[355],[510],50,,config/precision.json
+precision_8f14095849d1,precision,6-bit,Table 1,10,784,10,"[784, 10]",[500],[355],[510],50,,config/precision.json
+precision_cc70666dce9c,precision,12-bit,Table 1,10,784,10,"[784, 10]",[500],[355],[510],50,,config/precision.json
+precision_1f3332839d5e,precision,FP32,Table 1,10,784,10,"[784, 10]",[500],[355],[510],50,,config/precision.json
+figure3_73de03eb5258,figure3,Rank_Pct_1_K_5,Figure 3,10,784,10,"[784, 10]",[500],[5],[510],50,,config/rank_hidden.json
+figure3_d30ab6db3147,figure3,Rank_Pct_2_K_10,Figure 3,10,784,10,"[784, 10]",[500],[10],[510],50,,config/rank_hidden.json
+figure3_977dbdfd5fe2,figure3,Rank_Pct_4_K_20,Figure 3,10,784,10,"[784, 10]",[500],[20],[510],50,,config/rank_hidden.json
+figure3_76ca470d93c7,figure3,Rank_Pct_6_K_30,Figure 3,10,784,10,"[784, 10]",[500],[30],[510],50,,config/rank_hidden.json
+figure3_bfdceb5f5715,figure3,Rank_Pct_20_K_100,Figure 3,10,784,10,"[784, 10]",[500],[100],[510],50,,config/rank_hidden.json
+figure3_1a895d66d38a,figure3,Rank_Pct_39_K_200,Figure 3,10,784,10,"[784, 10]",[500],[200],[510],50,,config/rank_hidden.json
+figure3_2b6f2ad35931,figure3,Rank_Pct_98_K_500,Figure 3,10,784,10,"[784, 10]",[500],[500],[510],50,,config/rank_hidden.json
+figure3_d9f883a1049b,figure3,Nhid_16_K_11,Figure 3,10,784,10,"[784, 10]",[16],[11],[26],50,,config/rank_hidden.json
+figure3_f2910c62d3d0,figure3,Nhid_32_K_22,Figure 3,10,784,10,"[784, 10]",[32],[22],[42],50,,config/rank_hidden.json
+figure3_9e6fb339567e,figure3,Nhid_64_K_45,Figure 3,10,784,10,"[784, 10]",[64],[45],[74],50,,config/rank_hidden.json
+figure3_a50b2cdfc5e0,figure3,Nhid_128_K_90,Figure 3,10,784,10,"[784, 10]",[128],[90],[138],50,,config/rank_hidden.json
+figure3_59f919039bba,figure3,Nhid_256_K_179,Figure 3,10,784,10,"[784, 10]",[256],[179],[266],50,,config/rank_hidden.json
+figure3_21a5335dd2f5,figure3,Nhid_1000_K_700,Figure 3,10,784,10,"[784, 10]",[1000],[700],[1010],50,,config/rank_hidden.json
+parameter_budget_881e973be4db_71ced7,parameter_budget,P39997_K37_Nh305_ratio0.034,Table S3,10,784,10,"[784, 10]",[305],[37],[315],30,39997.0,config/parameter_budget.json
+parameter_budget_881e973be4db_f7bc72,parameter_budget,P39997_K46_Nh98_ratio0.052,Table S3,10,784,10,"[784, 10]",[98],[46],[108],30,39997.0,config/parameter_budget.json
+parameter_budget_881e973be4db_15e307,parameter_budget,P39997_K47_Nh80_ratio0.054_star,Table S3,10,784,10,"[784, 10]",[80],[47],[90],30,39997.0,config/parameter_budget.json
+parameter_budget_068cbf335474_ffe832,parameter_budget,P33345_K30_Nh332_ratio0.027,Table S3,10,784,10,"[784, 10]",[332],[30],[342],30,33345.0,config/parameter_budget.json
+parameter_budget_068cbf335474_6d70d8,parameter_budget,P33345_K38_Nh102_ratio0.042,Table S3,10,784,10,"[784, 10]",[102],[38],[112],30,33345.0,config/parameter_budget.json
+parameter_budget_068cbf335474_08792c,parameter_budget,P33345_K39_Nh80_ratio0.045_star,Table S3,10,784,10,"[784, 10]",[80],[39],[90],30,33345.0,config/parameter_budget.json
+parameter_budget_5f31cbc86f65_f5a504,parameter_budget,P20700_K23_Nh117_ratio0.025,Table S3,10,784,10,"[784, 10]",[117],[23],[127],30,20700.0,config/parameter_budget.json
+parameter_budget_5f31cbc86f65_83101f,parameter_budget,P20700_K24_Nh80_ratio0.027_star,Table S3,10,784,10,"[784, 10]",[80],[24],[90],30,20700.0,config/parameter_budget.json
+parameter_budget_5f31cbc86f65_614674,parameter_budget,P20700_K25_Nh46_ratio0.030,Table S3,10,784,10,"[784, 10]",[46],[25],[56],30,20700.0,config/parameter_budget.json
+precision_d4cc4c51fdcc,precision,10-bit,Table 1,10,784,10,"[784, 10]",[500],[355],[510],50,,config/precision.json
+precision_b811dc710d9c,precision,8-bit,Table 1,10,784,10,"[784, 10]",[500],[355],[510],50,,config/precision.json
+layered_seed_043,layered,Layered,Layered (Table S2),1,784,10,"[784, 500, 10]","[400, 100]","[800, 400]","[900, 110]",110,,config/layered.json
+layered_seed_044,layered,Layered,Layered (Table S2),1,784,10,"[784, 500, 10]","[400, 100]","[800, 400]","[900, 110]",110,,config/layered.json
+layered_seed_045,layered,Layered,Layered (Table S2),1,784,10,"[784, 500, 10]","[400, 100]","[800, 400]","[900, 110]",110,,config/layered.json
+layered_seed_046,layered,Layered,Layered (Table S2),1,784,10,"[784, 500, 10]","[400, 100]","[800, 400]","[900, 110]",110,,config/layered.json
+layered_seed_047,layered,Layered,Layered (Table S2),1,784,10,"[784, 500, 10]","[400, 100]","[800, 400]","[900, 110]",110,,config/layered.json
+layered_seed_048,layered,Layered,Layered (Table S2),1,784,10,"[784, 500, 10]","[400, 100]","[800, 400]","[900, 110]",110,,config/layered.json
+layered_seed_049,layered,Layered,Layered (Table S2),1,784,10,"[784, 500, 10]","[400, 100]","[800, 400]","[900, 110]",110,,config/layered.json
+layered_seed_050,layered,Layered,Layered (Table S2),1,784,10,"[784, 500, 10]","[400, 100]","[800, 400]","[900, 110]",110,,config/layered.json
+layered_seed_051,layered,Layered,Layered (Table S2),1,784,10,"[784, 500, 10]","[400, 100]","[800, 400]","[900, 110]",110,,config/layered.json
+layered_seed_052,layered,Layered,Layered (Table S2),1,784,10,"[784, 500, 10]","[400, 100]","[800, 400]","[900, 110]",110,,config/layered.json
